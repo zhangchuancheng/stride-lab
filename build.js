@@ -27,3 +27,8 @@ const out=shell.replace('<!--SCRIPT-->',()=>'<script type="application/json" id=
 const dest=film?'tests/film.html':test?'tests/proof.html':'小满学走路.html';
 fs.writeFileSync(dest,out);
 console.log(dest,fs.statSync(dest).size,'bytes');
+if(!test&&!film){
+  fs.mkdirSync('docs',{recursive:true});
+  fs.copyFileSync(dest,'docs/index.html');
+  console.log('GitHub Pages: docs/index.html');
+}

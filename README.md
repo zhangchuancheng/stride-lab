@@ -1,10 +1,12 @@
 # 小满学走路
 
-[互动实验 HTML](./小满学走路.html)　·　[42 秒短片 MP4](./小满学走路.mp4)　·　[查看汇总数据](./records/validation.json)
+**[在线试玩小满](https://zhangchuancheng.github.io/stride-lab/)**　·　[离线版 HTML](./小满学走路.html)　·　[42 秒短片 MP4](./小满学走路.mp4)　·　[查看汇总数据](./records/validation.json)
 
-在 GitHub 上点开 **小满学走路.html**，下载原始文件后双击，用支持 WebGL 2 和 WebAssembly 的新版 Edge 或 Chrome 打开。一个文件就能玩，模型、场景、引擎和参考数据都在里面。短片是另一个独立文件。
+点上方的「在线试玩小满」，等训练场出现，点击地面或选择「自主巡游」就能让它跑起来。首次打开需要加载约 13 MB 的页面，之后物理模拟和神经网络推理都在浏览器里运行。
 
-![小满在海岛训练场](./media/preview.png)
+想离线玩，可以在 GitHub 上点开 **小满学走路.html**，下载原始文件后双击，用支持 WebGL 2 和 WebAssembly 的新版 Edge 或 Chrome 打开。
+
+[![点击试玩小满](./media/preview.png)](https://zhangchuancheng.github.io/stride-lab/)
 
 ## 先看这三个地方
 
@@ -63,6 +65,8 @@ npm.cmd ci
 npm.cmd test
 npm.cmd run build
 ```
+
+常规构建会同时生成离线版和内容相同的 `docs/index.html`。GitHub Pages 从 `main` 分支的 `docs` 目录发布。更新互动版时，请一起提交这两个文件。
 
 下列命令会重新生成同名测试结果。为保留初始记录，可在独立副本中运行。训练权重和两套离线搜索动作已经随项目保存。
 
