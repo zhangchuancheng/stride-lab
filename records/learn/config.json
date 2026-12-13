@@ -1,0 +1,12 @@
+{
+  "seed": 467281,
+  "n": 256,
+  "steps": 32,
+  "iterations": 1800,
+  "epochs": 4,
+  "batches": 4,
+  "workers": 10,
+  "learners": 3,
+  "run": "learn",
+  "resume": ""
+}

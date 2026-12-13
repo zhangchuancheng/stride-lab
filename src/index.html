@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>小满学走路 · 海岛机器人实验室</title>
+<style>/*STYLE*/</style>
+</head>
+<body data-mode="field">
+<header>
+  <div class="brand">
+    <svg width="42" height="39" viewBox="0 0 48 44" fill="none" aria-hidden="true"><path fill="#ff7438" d="M6 15L3 5Q3 1 8 2L18 10H30L40 2Q45 1 45 5L42 15V31Q42 40 33 40H15Q6 40 6 31Z"/><rect x="9" y="14" width="30" height="21" rx="8" fill="#102e37"/><g stroke="#aefff1" stroke-width="3.6" stroke-linecap="round"><path d="M17 21v7m14-7v7"/></g><path stroke="#aefff1" stroke-width="2" stroke-linecap="round" d="M21 27q3 4 6 0"/></svg>
+    <div>小满学走路<small>STRIDE LAB &nbsp;/&nbsp; XM-12</small></div>
+  </div>
+  <nav aria-label="实验模式">
+    <button data-mode="field" class="active"><i data-i="paw"></i>自由操场</button>
+    <button data-mode="match"><i data-i="split"></i>成长对照</button>
+    <button data-mode="stress"><i data-i="wind"></i>抗推实验</button>
+  </nav>
+  <div class="utilities">
+    <button id="sound" aria-label="开启声音" title="开启声音"><i data-i="mute"></i></button>
+    <button id="expand" aria-label="全屏" title="切换全屏"><i data-i="expand"></i></button>
+    <button id="notebook"><i data-i="book"></i><span>训练笔记</span></button>
+  </div>
+</header>
+<main>
+  <canvas id="view" aria-label="海岛训练场。点地面让小满走过去，拖动改变视角。"></canvas>
+  <div id="loading"><span></span><b>小满正在醒来</b><small>正在加载本地物理引擎和神经网络</small></div>
+  <div id="data" class="glass">
+    <button id="detail" title="查看关节与步态" aria-expanded="false">
+      <div class="state"><span class="led"></span><span id="state">准备就绪</span></div>
+      <i data-i="graph"></i>
+    </button>
+    <div id="stats"><div><small>速度</small><b id="speed">0.00</b> m/s</div><div><small>倾角</small><b id="tilt">0.0</b> °</div><div><small>路程</small><b id="travel">0.00</b> m</div></div>
+    <section id="signals" hidden>
+      <div class="tag">脚底触地估计 <span>过去 2 秒</span></div>
+      <canvas id="feet" width="488" height="152"></canvas>
+      <div class="tag">12 个关节 <span>相对站姿的角度</span></div>
+      <canvas id="servo" width="488" height="116"></canvas>
+      <div class="legend">每条腿依次为髋侧摆、髋屈伸和膝屈伸</div>
+    </section>
+    <div id="impactStats" hidden><span id="infoA"></span><b id="infoB"></b></div>
+  </div>
+  <div id="tools" class="glass">
+    <button id="pause" aria-label="暂停" title="暂停或继续 · 空格"><i data-i="pause"></i></button>
+    <button id="rate" title="切换仿真速度">1×</button>
+    <button id="camera" aria-label="切换视角" title="切换视角 · C"><i data-i="camera"></i></button>
+    <button id="reset" aria-label="复位" title="复位 · R"><i data-i="reset"></i></button>
+  </div>
+  <div id="toast" role="status" hidden></div>
+  <button id="retry" class="primary" hidden><i data-i="graph"></i>原地再想办法</button>
+  <div id="field" class="bottom">
+    <div class="glass dock">
+      <button class="primary" id="roam"><i data-i="foot"></i><span>自主巡游</span></button>
+      <button id="sketch"><i data-i="pen"></i><span>画条路线</span></button>
+      <span class="divider"></span>
+      <button id="nudge"><i data-i="hand"></i>轻推<span class="wide">一下</span></button>
+      <button id="knock"><i data-i="wind"></i>用力推</button>
+      <button id="help" aria-label="操作说明" title="操作说明"><i data-i="help"></i></button>
+    </div>
+    <div class="hint"><span class="desk">点地面前往　·　拖动旋转　·　滚轮缩放　　<kbd>W</kbd><kbd>S</kbd> 前后　<kbd>A</kbd><kbd>D</kbd> 转向　<kbd>Q</kbd><kbd>E</kbd> 横移</span><span class="touch">点地面让小满走过去　·　单指拖动旋转</span></div>
+  </div>
+  <div id="lanes" hidden>
+    <div><section><small>初始权重</small><strong>第 0 轮</strong><output></output></section></div>
+    <div><section><small>学习早期</small><strong>第 100 轮</strong><output></output></section></div>
+    <div><section><small>训练结束</small><strong>第 1,800 轮</strong><output></output></section></div>
+  </div>
+  <div id="match" class="bottom" hidden>
+    <div class="glass box">
+      <div class="row"><button id="rematch" class="primary"><i data-i="reset"></i>重跑</button>
+      <div id="orders" class="choices"><button class="active">直走</button><button>左移</button><button>左转</button><button>后退</button></div></div>
+      <div class="row progress"><small id="aim">向前 1 m/s</small><input id="seek" aria-label="对照进度" type="range" min="0" max="400" value="0"><output id="timer">0.00 / 8 s</output></div>
+    </div>
+    <div class="hint">同一起点、同一指令，独立仿真　·　拖动进度条可逐步对照</div>
+  </div>
+  <div id="stress" class="bottom" hidden>
+    <div class="glass box">
+      <div class="row">
+        <button class="primary" id="test"><i data-i="play"></i><span>开始测试</span></button>
+        <div id="dirs" class="choices"><button class="active">向左</button><button>向右</button><button>向前</button><button>向后</button></div>
+        <button id="failcase" title="重现第一个未能站起的案例">挑战极限</button>
+      </div>
+      <div class="row adjust">
+        <label>冲量 <input id="force" type="range" min="0" max="11" value="9"><output id="ns">28 N·s</output></label>
+        <label>起步相位 <input id="phase" type="range" min="0" max="15" value="0"><output id="phi">0/16</output></label>
+      </div>
+    </div>
+    <div class="hint">先前进 1.2 秒，再推 0.1 秒　·　点「挑战极限」看它卡住后怎么办</div>
+  </div>
+</main>
+<dialog id="sheet">
+  <div class="title"><h2 id="title"></h2><button id="close" aria-label="关闭"><i data-i="x"></i></button></div>
+  <article id="content"></article>
+</dialog>
+<!--SCRIPT-->
+</body></html>

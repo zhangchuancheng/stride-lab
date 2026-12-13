@@ -1,0 +1,40 @@
+score peak/rms 0.88 0.1162
+encoded 0 of 1260 0.45 s
+encoded 100 of 1260 3.01 s
+encoded 200 of 1260 5.84 s
+encoded 300 of 1260 8.69 s
+encoded 400 of 1260 11.56 s
+encoded 500 of 1260 13.97 s
+encoded 600 of 1260 16.54 s
+encoded 700 of 1260 19.13 s
+encoded 800 of 1260 22.07 s
+encoded 900 of 1260 24.76 s
+encoded 1000 of 1260 27.22 s
+encoded 1100 of 1260 29.51 s
+encoded 1200 of 1260 31.6 s
+frame=602
+fps=0.00
+stream_0_0_q=-0.0
+bitrate=N/A
+total_size=N/A
+out_time_us=20885333
+out_time_ms=20885333
+out_time=00:00:20.885333
+dup_frames=0
+drop_frames=0
+speed=40.7x
+progress=continue
+frame=1260
+fps=0.00
+stream_0_0_q=-0.0
+bitrate=N/A
+total_size=N/A
+out_time_us=42000000
+out_time_ms=42000000
+out_time=00:00:42.000000
+dup_frames=0
+drop_frames=0
+speed=49.5x
+progress=end
+
+小满学走路.mp4 45270597 dd3e49af56da8fc893fd28aec4fb80ccf9ea55a70683ce31147653673068b3b4

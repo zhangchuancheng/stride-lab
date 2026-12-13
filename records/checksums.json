@@ -1,0 +1,14 @@
+{
+  "小满学走路.html": "6e0097b0140138dd778d8b33807775464a3825d86c924321803e2a4fbfd7bc9f",
+  "小满学走路.mp4": "dd3e49af56da8fc893fd28aec4fb80ccf9ea55a70683ce31147653673068b3b4",
+  "src/rethink.js": "c9caefa5224ab1522439f8414ad0c0a5117340093495ad8ec02f8d50ef26b1a4",
+  "src/control.js": "668a9a3160b8a6381bbc9f64ad51d5d2ad7fe5be876eb1b9436d7b91bd07b4d5",
+  "records/learn/training.jsonl": "ebcdf78cb2e222c72598996678d64a1f0babc992060d9b3f4ac7c35fa1157576",
+  "records/rise/training.jsonl": "1fc678631886627f1c423826acca0acf24c3897b1d619f3b8ee6ab4c488a9a06",
+  "records/validation.json": "005fbbeda786249a0c6bf5f9ed80030ffe8d6b4e3454ca752b513f185f8a5325",
+  "records/generalize.json": "efb53a51917aa0fddc40fb34893afef8368b6cd26f9ef1ebcfaaf74ec1e14ffa",
+  "records/paired.json": "94d833d1097972971aee67244a5b452335d6a3c431279236ac259119c41e87c9",
+  "records/rematch.json": "45d530bb9f52f9b5c938d4536a9e9370a772e782b4a5194f01f72028a56bd6dc",
+  "records/browser.json": "693e507c31ed6d37eae4ba6f409895318105ad09e8a75b966e9ed8a816e0d960",
+  "records/parity.json": "917f7bf6c93d227e4fe0a9c7b021ae3acb64415b9e9fa08ec887e2e9ceaf34aa"
+}

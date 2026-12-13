@@ -1,0 +1,10 @@
+* text=auto eol=lf
+
+# Keep recorded SHA-256 values valid on both Windows and Unix checkouts.
+records/** -text
+src/bud.xml -text
+*.bin binary
+*.pt binary
+*.png binary
+*.jpg binary
+*.mp4 binary

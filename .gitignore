@@ -1,0 +1,11 @@
+node_modules/
+.capture/
+*.pyc
+__pycache__/
+tests/screens/
+lab/*.dll
+lab/*.exe
+lab/*.rgb
+tests/proof.html
+tests/film.html
+tests/*.wav

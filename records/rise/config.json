@@ -1,0 +1,13 @@
+{
+  "seed": 15238,
+  "n": 256,
+  "steps": 32,
+  "iterations": 1500,
+  "epochs": 4,
+  "batches": 4,
+  "workers": 10,
+  "learners": 3,
+  "run": "rise",
+  "recover": true,
+  "resume": ""
+}

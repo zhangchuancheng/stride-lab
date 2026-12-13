@@ -1,0 +1,89 @@
+<mujoco model="BUD-12">
+  <compiler angle="radian" autolimits="true"/>
+  <option timestep=".005" integrator="implicitfast" solver="Newton" cone="elliptic" iterations="7" tolerance="1e-8" gravity="0 0 -9.81"/>
+  <default>
+    <joint damping=".18" armature=".014"/>
+    <geom friction=".91 .01 .001" solref=".014 1" solimp=".92 .96 .003" condim="3" contype="1" conaffinity="2"/>
+  </default>
+  <worldbody>
+    <geom name="ground" type="plane" size="0 0 .1" contype="2" conaffinity="1"/>
+    <body name="base" pos="0 0 .367">
+      <freejoint/>
+      <geom name="trunk" type="box" size=".241 .098 .077" mass="5.65"/>
+      <geom name="head" type="box" pos=".236 0 .059" size=".079 .099 .077" mass=".51"/>
+      <geom name="back" type="box" pos="-.04 0 .086" size=".128 .084 .038" mass=".32"/>
+      
+      <body name="fl_hip" pos="0.196 0.093 0">
+        <joint name="fl_a" axis="1 0 0" range="-.8 .8"/>
+        <geom type="capsule" fromto="0 0 0 0 0.069 0" size=".034" mass=".34"/>
+        <body name="fl_upper" pos="0 0.069 0">
+          <joint name="fl_b" axis="0 -1 0" range="-1.25 2.4"/>
+          <geom type="capsule" fromto="0 0 0 0 0 -.215" size=".026" mass=".53"/>
+          <body name="fl_lower" pos="0 0 -.215">
+            <joint name="fl_c" axis="0 -1 0" range="-2.67 -.25"/>
+            <geom type="capsule" fromto="0 0 0 0 0 -.187" size=".018" mass=".21"/>
+            <geom name="fl_pad" type="sphere" pos="0 0 -.221" size=".031" mass=".084" priority="1"/>
+            <site name="fl_foot" pos="0 0 -.221" size=".01"/>
+          </body>
+        </body>
+      </body>
+      <body name="fr_hip" pos="0.196 -0.093 0">
+        <joint name="fr_a" axis="1 0 0" range="-.8 .8"/>
+        <geom type="capsule" fromto="0 0 0 0 -0.069 0" size=".034" mass=".34"/>
+        <body name="fr_upper" pos="0 -0.069 0">
+          <joint name="fr_b" axis="0 -1 0" range="-1.25 2.4"/>
+          <geom type="capsule" fromto="0 0 0 0 0 -.215" size=".026" mass=".53"/>
+          <body name="fr_lower" pos="0 0 -.215">
+            <joint name="fr_c" axis="0 -1 0" range="-2.67 -.25"/>
+            <geom type="capsule" fromto="0 0 0 0 0 -.187" size=".018" mass=".21"/>
+            <geom name="fr_pad" type="sphere" pos="0 0 -.221" size=".031" mass=".084" priority="1"/>
+            <site name="fr_foot" pos="0 0 -.221" size=".01"/>
+          </body>
+        </body>
+      </body>
+      <body name="rl_hip" pos="-0.196 0.093 0">
+        <joint name="rl_a" axis="1 0 0" range="-.8 .8"/>
+        <geom type="capsule" fromto="0 0 0 0 0.069 0" size=".034" mass=".34"/>
+        <body name="rl_upper" pos="0 0.069 0">
+          <joint name="rl_b" axis="0 -1 0" range="-1.25 2.4"/>
+          <geom type="capsule" fromto="0 0 0 0 0 -.215" size=".026" mass=".53"/>
+          <body name="rl_lower" pos="0 0 -.215">
+            <joint name="rl_c" axis="0 -1 0" range="-2.67 -.25"/>
+            <geom type="capsule" fromto="0 0 0 0 0 -.187" size=".018" mass=".21"/>
+            <geom name="rl_pad" type="sphere" pos="0 0 -.221" size=".031" mass=".084" priority="1"/>
+            <site name="rl_foot" pos="0 0 -.221" size=".01"/>
+          </body>
+        </body>
+      </body>
+      <body name="rr_hip" pos="-0.196 -0.093 0">
+        <joint name="rr_a" axis="1 0 0" range="-.8 .8"/>
+        <geom type="capsule" fromto="0 0 0 0 -0.069 0" size=".034" mass=".34"/>
+        <body name="rr_upper" pos="0 -0.069 0">
+          <joint name="rr_b" axis="0 -1 0" range="-1.25 2.4"/>
+          <geom type="capsule" fromto="0 0 0 0 0 -.215" size=".026" mass=".53"/>
+          <body name="rr_lower" pos="0 0 -.215">
+            <joint name="rr_c" axis="0 -1 0" range="-2.67 -.25"/>
+            <geom type="capsule" fromto="0 0 0 0 0 -.187" size=".018" mass=".21"/>
+            <geom name="rr_pad" type="sphere" pos="0 0 -.221" size=".031" mass=".084" priority="1"/>
+            <site name="rr_foot" pos="0 0 -.221" size=".01"/>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position joint="fl_a" kp="48" kv="1.5" forcerange="-24 24"/>
+    <position joint="fl_b" kp="48" kv="1.5" forcerange="-26 26"/>
+    <position joint="fl_c" kp="52" kv="1.5" forcerange="-28 28"/>
+    <position joint="fr_a" kp="48" kv="1.5" forcerange="-24 24"/>
+    <position joint="fr_b" kp="48" kv="1.5" forcerange="-26 26"/>
+    <position joint="fr_c" kp="52" kv="1.5" forcerange="-28 28"/>
+    <position joint="rl_a" kp="48" kv="1.5" forcerange="-24 24"/>
+    <position joint="rl_b" kp="48" kv="1.5" forcerange="-26 26"/>
+    <position joint="rl_c" kp="52" kv="1.5" forcerange="-28 28"/>
+    <position joint="rr_a" kp="48" kv="1.5" forcerange="-24 24"/>
+    <position joint="rr_b" kp="48" kv="1.5" forcerange="-26 26"/>
+    <position joint="rr_c" kp="52" kv="1.5" forcerange="-28 28"/>
+  </actuator>
+  <keyframe><key name="ready" qpos="0 0 .367 1 0 0 0 0 .735 -1.46 0 .735 -1.46 0 .735 -1.46 0 .735 -1.46" ctrl="0 .735 -1.46 0 .735 -1.46 0 .735 -1.46 0 .735 -1.46"/></keyframe>
+</mujoco>

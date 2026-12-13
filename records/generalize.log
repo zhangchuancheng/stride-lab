@@ -1,0 +1,4 @@
+all { stable: 96, recovered: 159, rescued: 1 }
+0.34 0.58 { recovered: 47, stable: 41 }
+0.58 0.82 { stable: 30, recovered: 52, rescued: 1 }
+0.82 1.06 { stable: 25, recovered: 60 }

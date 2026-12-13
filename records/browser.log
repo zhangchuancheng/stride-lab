@@ -1,0 +1,29 @@
+no external resources True
+sound True
+pause True
+manual forward True
+free recovery 站稳了 · 预演了 23 种动作
+instructions True
+notes True
+distance 0 前进 0.14 m True
+distance 100 前进 3.64 m True
+distance 1800 前进 7.60 m True
+rewind True
+turn 转过 504°
+2x True
+28 left True
+failed phase 10 True
+new plan 10 True
+failed phase 14 True
+new plan 14 True
+failed phase 12 True
+new plan 12 True
+14 left 4.00 s
+heart path True
+phonefield fit [] True
+phonematch fit [] True
+phonestress fit [] True
+laptopfield fit [] True
+laptopmatch fit [] True
+laptopstress fit [] True
+browser errors 0 True

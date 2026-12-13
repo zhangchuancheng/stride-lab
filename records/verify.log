@@ -1,0 +1,49 @@
+walk 0 {
+  x: 0.13675901804618942,
+  y: 0.015984762589813552,
+  forward: -0.006226352139895753,
+  side: 0.0029434535502435347,
+  yaw: 0.012142825567998608,
+  peak: 26.76012550667452,
+  fall: -1
+}
+walk 100 {
+  x: 3.6419633752292224,
+  y: -2.5878493066833395,
+  forward: 0.616323748317449,
+  side: 0.04144385075970497,
+  yaw: -0.16727921253694344,
+  peak: 13.084688326922183,
+  fall: -1
+}
+walk 400 {
+  x: 7.375598607579291,
+  y: -0.5302642817867717,
+  forward: 0.9363698495970493,
+  side: -0.006868196585167936,
+  yaw: -0.005029698651297518,
+  peak: 9.939228576541321,
+  fall: -1
+}
+walk 1800 {
+  x: 7.595365690900168,
+  y: 1.0197580688743186,
+  forward: 0.9686164790408275,
+  side: -0.013881813799958773,
+  yaw: 0.02934157305766406,
+  peak: 5.906663313620351,
+  fall: -1
+}
+push { ns: 0, n: 64, stable: 64, recovered: 0 }
+push { ns: 8, n: 64, stable: 64, recovered: 0 }
+push { ns: 12, n: 64, stable: 64, recovered: 0 }
+push { ns: 14, n: 64, stable: 64, recovered: 0 }
+push { ns: 16, n: 64, stable: 62, recovered: 2 }
+push { ns: 18, n: 64, stable: 59, recovered: 5 }
+push { ns: 20, n: 64, stable: 51, recovered: 13 }
+push { ns: 22, n: 64, stable: 46, recovered: 18 }
+push { ns: 24, n: 64, stable: 33, recovered: 31 }
+push { ns: 28, n: 64, stable: 26, recovered: 38 }
+push { ns: 32, n: 64, stable: 22, recovered: 41 }
+push { ns: 36, n: 64, stable: 21, recovered: 41 }
+drops { tried: 128, down: 128, recovered: 128 }

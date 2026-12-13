@@ -1,0 +1,17 @@
+
+> stride-lab@1.0.0 test
+> node --test tests/*.test.js
+
+✔ the evidence is for the shipped model, policies, solver and trial definitions (7.7236ms)
+✔ 8-second prediction with no steering assistance and deterministic timeline seeks (228.6812ms)
+✔ impulse is integrated over five policy ticks only (2.1855ms)
+✔ new search keeps failed state intact and never resets the live physics clock (1054.0312ms)
+✔ both reference routes finish and return to within 19 cm of origin (191.6074ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1634.128

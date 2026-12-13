@@ -1,0 +1,13 @@
+{
+  "name": "stride-lab",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "verify": "node lab/verify.js",
+    "test": "node --test tests/*.test.js",
+    "build": "node build.js"
+  },
+  "dependencies": {"three": "0.187.0", "@mujoco/mujoco":"3.8.0"},
+  "devDependencies": {"esbuild": "0.28.2"}
+}

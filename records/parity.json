@@ -1,0 +1,12 @@
+{
+  "samples": 1024,
+  "angles": 12288,
+  "actionMax": 1.6093254089355469e-06,
+  "actionMAE": 1.0100831104864483e-07,
+  "observationMax": 0.0,
+  "posMax": 1.5543122344752192e-15,
+  "velMax": 1.3633538742396922e-13,
+  "mappingMax": 0.0,
+  "mass": 11.136,
+  "parameters": 25900
+}

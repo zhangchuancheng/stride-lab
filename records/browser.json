@@ -1,0 +1,121 @@
+{
+  "browser": "159.0.4402.55",
+  "checks": [
+    [
+      "no external resources",
+      true
+    ],
+    [
+      "sound",
+      true
+    ],
+    [
+      "pause",
+      true
+    ],
+    [
+      "manual forward",
+      true
+    ],
+    [
+      "free recovery",
+      "站稳了 · 预演了 23 种动作"
+    ],
+    [
+      "instructions",
+      true
+    ],
+    [
+      "notes",
+      true
+    ],
+    [
+      "distance 0 前进 0.14 m",
+      true
+    ],
+    [
+      "distance 100 前进 3.64 m",
+      true
+    ],
+    [
+      "distance 1800 前进 7.60 m",
+      true
+    ],
+    [
+      "rewind",
+      true
+    ],
+    [
+      "turn",
+      "转过 504°"
+    ],
+    [
+      "2x",
+      true
+    ],
+    [
+      "28 left",
+      true
+    ],
+    [
+      "failed phase 10",
+      true
+    ],
+    [
+      "new plan 10",
+      true
+    ],
+    [
+      "failed phase 14",
+      true
+    ],
+    [
+      "new plan 14",
+      true
+    ],
+    [
+      "failed phase 12",
+      true
+    ],
+    [
+      "new plan 12",
+      true
+    ],
+    [
+      "14 left",
+      "4.00 s"
+    ],
+    [
+      "heart path",
+      true
+    ],
+    [
+      "phonefield fit []",
+      true
+    ],
+    [
+      "phonematch fit []",
+      true
+    ],
+    [
+      "phonestress fit []",
+      true
+    ],
+    [
+      "laptopfield fit []",
+      true
+    ],
+    [
+      "laptopmatch fit []",
+      true
+    ],
+    [
+      "laptopstress fit []",
+      true
+    ],
+    [
+      "browser errors 0",
+      true
+    ]
+  ]
+}
