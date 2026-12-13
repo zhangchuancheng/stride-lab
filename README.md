@@ -1,12 +1,22 @@
 # 小满学走路
 
-**[在线试玩小满](https://zhangchuancheng.github.io/stride-lab/)**　·　[离线版 HTML](./小满学走路.html)　·　[42 秒短片 MP4](./小满学走路.mp4)　·　[查看汇总数据](./records/validation.json)
+训练 1,800 轮后，小满在 8 秒里能多走几米？打开声音，看完这段 **58 秒宣传片**，再带它去散步。
 
-点上方的「在线试玩小满」，等训练场出现，点击地面或选择「自主巡游」就能让它跑起来。首次打开需要加载约 13 MB 的页面，之后物理模拟和神经网络推理都在浏览器里运行。
+https://github.com/user-attachments/assets/fa8d9428-1407-4756-b4c3-a01b157f0c7b
 
-想离线玩，可以在 GitHub 上点开 **小满学走路.html**，下载原始文件后双击，用支持 WebGL 2 和 WebAssembly 的新版 Edge 或 Chrome 打开。
+## [在线试玩小满](https://zhangchuancheng.github.io/stride-lab/)
 
-[![点击试玩小满](./media/preview.png)](https://zhangchuancheng.github.io/stride-lab/)
+等训练场出现，点一下地面，小满就会跑过去。也可以点「自主巡游」，让它自己逛逛。
+
+[下载高清宣传片](./小满学走路_宣传版.mp4?raw=true)　·　[保存扫码海报](./小满学走路_扫码海报.png?raw=true)　·　[下载 42 秒原片](./小满学走路.mp4?raw=true)
+
+[![小满学走路宣传海报。点击海报直接试玩，或扫描上方二维码试玩、下方二维码查看源码。](./小满学走路_扫码海报.png)](https://zhangchuancheng.github.io/stride-lab/)
+
+首次打开训练场需要加载约 13 MB，之后物理模拟和神经网络推理都在浏览器里运行。
+
+想离线玩，可以在 GitHub 上点开 [小满学走路.html](./小满学走路.html)，下载原始文件后双击，用支持 WebGL 2 和 WebAssembly 的新版 Edge 或 Chrome 打开。
+
+[查看操作界面](./media/preview.png)　·　[查看汇总数据](./records/validation.json)
 
 ## 先看这三个地方
 
